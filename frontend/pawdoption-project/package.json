@@ -29,6 +29,7 @@
   },
   "devDependencies": {
     "@quasar/app-vite": "^3.10.4",
+    "@quasar/cli": "^5.0.10",
     "autoprefixer": "^10.4.27",
     "oxfmt": "^0.x",
     "oxlint": "^1.x",
